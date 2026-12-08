@@ -1,0 +1,2 @@
+# Only needed for LLM mode. Rule-based mode and tests use the standard library.
+anthropic>=0.40
